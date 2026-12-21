@@ -1,6 +1,6 @@
 # Hi there, I'm Lenish Pandey 👋
 
-I'm an undergraduate student at **Florida International University (FIU)** majoring in **Mathematics and Computer Science** with a concentration in **Mathematical Data Science**. I love building intelligent systems, exploring cutting-edge tech, and working on projects inspired by automation and human-computer synergy.
+I'm an undergraduate student at **Florida International University (FIU)** majoring in **Mathematics and Computer Science** with a concentration in **Mathematical Data Science**. I love building intelligent systems, exploring cutting-edge tech, and working on projects inspired by information science.
 
 ---
 
